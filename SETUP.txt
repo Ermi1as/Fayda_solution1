@@ -1,0 +1,3 @@
+1. Supabase > SQL Editor: paste and run schema.sql (once).
+2. Upload every file in this zip to the customer site, keep assets/ and manifest.webmanifest. Delete the old admin files there.
+Nothing else to deploy.
